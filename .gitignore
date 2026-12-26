@@ -1,0 +1,23 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Generated files
+outputs/*
+!outputs/.gitkeep
+
+# AI models
+*.safetensors
+*.ckpt
+*.pth
+*.pt
+*.onnx
+
+# System
+.DS_Store
+.idea/
+.vscode/
