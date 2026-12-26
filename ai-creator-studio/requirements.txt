@@ -1,0 +1,2 @@
+# Core project uses Python standard library only.
+# Add provider SDKs here only after choosing a generation service.
